@@ -63,6 +63,10 @@ public class PatientService {
 			patient.setPhotoUrl(setPatientRequest.getPhotoUrl());
 		}
 		
+		if(setPatientRequest.getFullName() != null) {
+			patient.setFullName(setPatientRequest.getFullName());
+		}
+		
 		
 		if(setPatientRequest.getCoverPhotoUrl() != null) {
 			patient.setCoverPhotoUrl(setPatientRequest.getCoverPhotoUrl());
@@ -77,6 +81,7 @@ public class PatientService {
 		 return new PatientInfoResponce(
 					patient.getId(), 
 					patient.getUser().getUsername(), 
+					patient.getFullName(),
 					patient.getGender(),
 					patient.getEmail(), 
 					patient.getAddress(), 

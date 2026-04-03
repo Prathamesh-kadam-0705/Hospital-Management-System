@@ -9,6 +9,8 @@ public class SetPatientRequest {
 
 	private String username;
 	
+	private String fullName;
+	
 	private String gender;
 	
 	private String email;

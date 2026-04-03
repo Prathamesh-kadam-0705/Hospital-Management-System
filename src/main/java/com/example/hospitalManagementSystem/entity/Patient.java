@@ -29,6 +29,8 @@ public class Patient {
 	@Id
 	private Long id;
 	
+	private String fullName;
+	
 	private String email;
 	
 	private String address;
@@ -45,6 +47,9 @@ public class Patient {
 	private String photoUrl;
 	
 	private String coverPhotoUrl;
+	
+	@OneToOne(mappedBy = "patient")
+	private Doctor doctor;
 	
 	@CreationTimestamp
 	private LocalDateTime createdAt;

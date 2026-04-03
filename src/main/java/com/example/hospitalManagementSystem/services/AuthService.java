@@ -43,6 +43,7 @@ public class AuthService {
 		
 		 Patient patient = new Patient();
 		    patient.setUser(user); 
+		    patient.setId(user.getId());
 //		    patient.setEmail(user.getUsername()); 
 
 		    patientRepository.save(patient);
